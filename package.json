@@ -1,0 +1,34 @@
+{
+  "name": "justscrape",
+  "version": "1.0.0",
+  "description": "CLI tool to help junior developers find and apply for IT jobs",
+  "type": "module",
+  "main": "src/cli/index.ts",
+  "scripts": {
+    "start": "node --loader ts-node/esm src/cli/index.ts",
+    "scrape": "node --loader ts-node/esm src/cli/index.ts scrape",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "scraping",
+    "jobs",
+    "junior",
+    "it"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cli-progress": "^3.12.0",
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "playwright": "^1.58.2"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}
