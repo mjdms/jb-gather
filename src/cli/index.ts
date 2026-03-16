@@ -5,7 +5,7 @@ import { config } from '../config/config.js';
 const program = new Command();
 
 program
-  .name('auto-dev-apply')
+  .name('jb-gather')
   .description('CLI tool to help junior developers find and apply for IT jobs')
   .version('1.0.0');
 
